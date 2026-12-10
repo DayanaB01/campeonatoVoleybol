@@ -20,7 +20,7 @@ def menu(num):
         elif num == 2:
             consultarEquipos()
         elif num == 3:
-            print("bike is Yamaha")
+            pendientesFinalizados()
         elif num == 4:
             print("bike is Yamaha")
         elif num == 5:
@@ -45,14 +45,28 @@ def consultarEquipos ():
         print(" ",i,"Equipo: ",equipo)
         for e in arrayEquipo:
             if equipo != e:
-                combinacion = f"{equipo} - vs {e}"
+                part= f"{equipo} vs {e}"
+                print(f"{part}")
+                partido = str(input("El partido anterior esta: pendiente/finalizado?: "))
+                combinacion = f"{part} -> {partido}"
                 arrayPartidos.append(combinacion)
-                print(f"{combinacion}") 
+                print(f"{combinacion}")
 
 
 #3 Consultar partidos pendientes y finalizados
 
-
+def pendientesFinalizados():
+    subcadena = 'pendiente'
+    mostrarPendientes = ''
+    mostrarFinalizados = ''
+    for partido in arrayPartidos:
+        if subcadena in partido:
+            mostrarPendientes += f"{partido}, \n"             
+        else:
+            mostrarFinalizados += f"{partido}, "  
+            #print(f"Partidos finalizados: {partido}")
+    print(f"Partidos pendientes: {mostrarPendientes}")
+    print(f"Partidos finalizados: {mostrarFinalizados}")
 
 #4 Registrar resultado en sets de un partido pendiente
 #5 Modificar el nombre de un equipo, tambien en sus partidos, mosstrando antes y despues
