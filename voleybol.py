@@ -1,14 +1,4 @@
-import random
 #Campeonato voleibol.
-#Se juegan a 5 sets
-#Gana el equipo que consigue 3 sets
-
-#CONDICIONES
-#RESULTADOS VALIDOS: 3-0,3-1,3-2    O    0-3,1-3,2-3
-#GANADOR:
-# 3 PUNTOS GANADOR EN 3-1,3-0  
-# 2 GANADOR EN 3-2 Y 1 PERDEDOR
-# NO REPETIR RESULTADOS
 arrayEquipo = [];
 arrayCuota = [];
 arrayPartidos = [];
@@ -148,7 +138,7 @@ def modificarEquipo():
         nombre.replace(modificado, n)
     print("Nombre del equipo antes: ", modificado, " ahora: ", n)
 
-#6 Generar tabla con partidos jugados,ganados,perdidos,puntos y porcentaje de victorias.
+#6 Generar tabla con partidos jugados,ganados,perdidos,puntos.
 def tabla():
     for i in arrayTabla:
         print(i)
@@ -163,7 +153,7 @@ def resumen():
     print(f"Recaudo pos inscripciones: $", total )
 
  
-
+#Menu
 msgMenu=f'Ingresa un número para ingresar al siguiente menú: \n \
                 1: Registrar equipos con nombre y cuota de inscripción.\n \
                 2: Consultar equipos y programar partidos\n \
